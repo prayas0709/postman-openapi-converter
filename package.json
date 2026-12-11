@@ -1,0 +1,14 @@
+{
+  "name": "postman-openapi-converter-proof",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproduction and patch for openapi-to-postmanv2: dropped info.externalDocs and a 20 MB package",
+  "scripts": {
+    "test": "mocha test/*.test.js",
+    "size": "node scripts/package-size.js package"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "openapi-to-postmanv2": "6.4.6"
+  }
+}

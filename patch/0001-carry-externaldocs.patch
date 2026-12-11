@@ -1,0 +1,22 @@
+diff --git a/lib/schemaUtils.js b/lib/schemaUtils.js
+index 9d5e498..e17f638 100644
+--- a/lib/schemaUtils.js
++++ b/lib/schemaUtils.js
+@@ -469,6 +469,17 @@ module.exports = {
+         description += 'Contact Support:\n' + contact.join('\n');
+       }
+     }
++    // info.externalDocs points at the human documentation for the API. It has no
++    // field of its own in a Postman collection, so carry it as a link in the
++    // collection description rather than dropping it.
++    if (_.get(openapi, 'info.externalDocs.url')) {
++      const externalDocs = openapi.info.externalDocs;
++      const label = externalDocs.description || 'External documentation';
++      if (description !== '') {
++        description += '\n\n';
++      }
++      description += label + ': ' + externalDocs.url;
++    }
+     return description;
+   },
+ 

@@ -1,0 +1,10 @@
+
+
+  info.externalDocs
+    ✔ carries the documentation link into the collection description
+    ✔ falls back to a generic label when externalDocs has no description
+    ✔ leaves a spec without externalDocs untouched
+
+
+  3 passing (17ms)
+

@@ -1,0 +1,35 @@
+
+
+  info.externalDocs
+    1) carries the documentation link into the collection description
+    2) falls back to a generic label when externalDocs has no description
+    ✔ leaves a spec without externalDocs untouched
+
+
+  1 passing (15ms)
+  2 failing
+
+  1) info.externalDocs
+       carries the documentation link into the collection description:
+
+      AssertionError [ERR_ASSERTION]: the externalDocs url is missing from the collection description: "A sample API."
+      + expected - actual
+
+      -false
+      +true
+      
+      at Context.<anonymous> (test/externalDocs.test.js:43:12)
+
+  2) info.externalDocs
+       falls back to a generic label when externalDocs has no description:
+
+      AssertionError [ERR_ASSERTION]: the url is missing: ""
+      + expected - actual
+
+      -false
+      +true
+      
+      at Context.<anonymous> (test/externalDocs.test.js:54:12)
+
+
+

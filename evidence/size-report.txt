@@ -1,0 +1,22 @@
+path                    size        files
+.claude                 14.46 MB    450
+oas.json                2.35 MB     1
+assets                  1.09 MB     6
+lib                     0.45 MB     41
+libV2                   0.30 MB     10
+dist                    0.16 MB     88
+CHANGELOG.md            0.04 MB     1
+README.md               0.01 MB     1
+bin                     0.01 MB     1
+LICENSE.md              0.01 MB     1
+OPTIONS.md              0.01 MB     1
+package.json            0.01 MB     1
+SYNC_OPTIONS.md         0.00 MB     1
+validator_perf.js       0.00 MB     1
+.nvmrc                  0.00 MB     1
+--------------------------------------------
+total                   18.89 MB    605
+
+.claude is 77% of the unpacked package
+oas.json is 12% of the unpacked package
+assets is 6% of the unpacked package
